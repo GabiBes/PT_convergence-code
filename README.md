@@ -45,7 +45,7 @@ Somit ergibt sich die Näherung $E_{\text{approx}} = E_1^{(0)} - \frac{(\lambda 
 ## 3. Analyse der Konvergenz
 Die Genauigkeit des perturbativen Ansatzes hängt vom Verhältnis zwischen der Störungsstärke $\lambda V$ und der Energieaufspaltung des ungestörten Systems ab. In der Abbildung setzen wir die Kopplungsstärke $V$ gleich der Energiedifferenz $\Delta E$ (d. h. $V = \Delta E$). In diesem Fall entspricht ein Störungsfaktor von $\lambda = 1.0$ einer Kopplungsstärke, die exakt der Energieaufspaltung entspricht.
 
-![Vergleich zwischen der exakten Energielösung und der Störungstheorie zweiter Ordnung](PT_convergence.png)
+![Vergleich zwischen der exakten Energielösung und der Störungstheorie zweiter Ordnung](PT_Convergence.png)
 *Abbildung 1: Vergleich zwischen der exakten Energielösung und der Störungstheorie zweiter Ordnung, zusammen mit der Analyse des relativen Fehlers.*
 
 Wie in Abbildung 1 zu sehen ist, liefert die Störungstheorie für sehr kleine $\lambda$ eine exzellente Näherung, weicht jedoch schnell ab, wenn die Störung zunimmt. Insbesondere beobachten wir, dass:
